@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>مراقب أراضي سكني</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 40px; 
+            background: #f0f8ff;
+        }
+        .container { 
+            max-width: 800px; 
+            margin: 0 auto; 
+            background: white; 
+            padding: 30px; 
+            border-radius: 10px;            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+    </style>
+    <script src="land-monitor.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1 style="color: #00aca9; text-align: center;">🏠 مراقب أراضي سكني</h1>
+        <p style="text-align: center;">جاري مراقبة الأراضي الجديدة...</p>
+        
+        <!-- الويدجت يظهر هنا -->
+        <div id="sakani-monitor"></div>
+        
+        <div style="margin-top: 30px; text-align: center; color: #666;">
+            <small>يعمل تلقائياً - آخر تحديث: <span id="update-time">الآن</span></small>
+        </div>
+    </div>
+
+    <script>
+        // تحديث الوقت
+        setInterval(() => {
+            document.getElementById('update-time').textContent = new Date().toLocaleTimeString('ar-SA');
+        }, 60000);
+    </script>
+</body>
+</html>
